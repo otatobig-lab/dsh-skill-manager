@@ -1,0 +1,53 @@
+{
+  "name": "dsh-skill-manager",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Manage user-level DSH skills from the Plugins page: skill packs, notes, enable/disable, install and remove.",
+  "license": "MIT",
+  "author": "otatobig-lab",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otatobig-lab/dsh-skill-manager.git"
+  },
+  "homepage": "https://github.com/otatobig-lab/dsh-skill-manager#readme",
+  "bugs": {
+    "url": "https://github.com/otatobig-lab/dsh-skill-manager/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "skills",
+    "skill-manager"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

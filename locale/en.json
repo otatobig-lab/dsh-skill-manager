@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill manager",
+    "description": "Adds a Skills tab to the Plugins page: groups user skills into skill packs (the top level lists packs; open one to see its skills; membership is stored in ~/.dsh/skill-manager-packs.json), searches and inspects installed skills, expands a SKILL.md and its file list, attaches a personal note to any skill or skill pack (stored in ~/.dsh/skill-manager-notes.json), enables or disables user skills, installs a skill from a local folder, opens skill folders, and moves skills to a removed folder. The list and actions cover the user skills directory (~/.dsh/skills) and its sibling skills-disabled / skills-removed folders; built-in and other plugin-provided skills are listed read-only. After enabling or disabling a skill, a page refresh or a new session may be needed before the / picker reflects the change."
+  }
+}
